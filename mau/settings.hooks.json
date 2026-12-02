@@ -1,0 +1,12 @@
+{
+  "_ghi_chu": "Mẫu để chép tay vào ~/.claude/settings.json (cai-dat.py tự làm việc này). Thay <PY> bằng đường dẫn python, <DIR> bằng thư mục chứa hook, dùng dấu /.",
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "\"<PY>\" -I \"<DIR>/tiet-kiem-token/canh-bao-phien-dai.py\"", "timeout": 15 } ] }
+    ],
+    "PreToolUse": [
+      { "hooks": [ { "type": "command", "command": "\"<PY>\" -I \"<DIR>/tiet-kiem-token/chan-phien-da-nen.py\"", "timeout": 15 } ] },
+      { "matcher": "Bash", "hooks": [ { "type": "command", "command": "\"<PY>\" -I \"<DIR>/tiet-kiem-token/cat-ket-qua-dai.py\"", "timeout": 15 } ] }
+    ]
+  }
+}

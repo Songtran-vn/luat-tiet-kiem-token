@@ -1,0 +1,9 @@
+2026-01-01 09:10 | BAT-DAU | viec=dang-50-the | tong=5 buoc
+2026-01-01 09:12 | CHOT 1 | tai du lieu xong | state/01-du-lieu.json
+2026-01-01 09:20 | CHOT 2 | tao 50 the xong | state/02-the.html
+2026-01-01 09:25 | LOI | buoc 3 dang web: het han token dang nhap
+2026-01-01 09:40 | TIEP-TU-CHOT 2 | chay lai tu buoc 3
+2026-01-01 09:45 | CHOT 3 | da dang | https://vi-du.com
+2026-01-01 09:46 | XONG
+# Quy uoc: chi ghi them, khong sua dong cu. Loi thi doc CHOT cuoi, chay tiep tu do (ghi TIEP-TU-CHOT n).
+# Bat dau lai bo ket qua cu thi ghi: LAM-LAI-TU-DAU | ly do. Khong ghi mat khau/khoa vao day.
